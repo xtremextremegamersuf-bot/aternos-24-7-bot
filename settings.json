@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.host",
-    "port": 25565,
+    "ip": "ChaosForge_SMP.aternos.me",
+    "port": 21443,
     "version": "1.20.1",
     "try-creative": false
   },
